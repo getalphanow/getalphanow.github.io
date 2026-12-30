@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ALPHA for Windows and Mac</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ALPHA is a portfolio app for your own computer. Ask it about your stocks, watch it draw the chart, and see what a crash could cost you.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#100F0E">
+<meta property="og:title" content="ALPHA: Go inside your portfolio."><meta property="og:description" content="ALPHA is a portfolio app for your own computer. Ask it about your stocks, watch it draw the chart, and see what a crash could cost you."><meta property="og:image" content="https://getalphanow.github.io/media/film.jpg">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9464eae6">
+<script>
+/* The film opens the page, unless you switched it off, asked for less motion or data, or came for one part of the page. */
+try{const h=location.hash;if(true&&localStorage.getItem('film')!=='off'&&(!h||h.startsWith('#code'))&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData)document.documentElement.classList.add('opening')}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="The ALPHA film" hidden>
+  <video id="opener" muted playsinline preload="none"></video>
+  <div class="intro-top"><img src="media/mark.png" alt="" width="34" height="34"><span class="intro-keys"><button class="button glass" id="sharp" type="button" hidden>Play in 4K</button><button class="button glass" id="sound" type="button">Turn on sound</button></span></div>
+  <div class="intro-foot">
+    <label class="tick"><input type="checkbox" id="never"><span>Don't play this next time</span></label>
+    <button class="button gold" id="enter" type="button">Skip to the site</button>
+  </div>
+  <i class="intro-line" id="line"></i>
+</div>
+<p class="news" hidden></p>
+<nav aria-label="Main" id="nav">
+  <a class="brand" href="#top" aria-label="ALPHA, top of page"><img class="mark-night" src="media/mark.png" alt="" width="36" height="36"><img class="mark-day" src="media/mark-day.png" alt="" width="36" height="36">ALPHA</a>
+  <a href="#does">What it does</a><a href="#new">New</a><a href="#honest">Test results</a><a href="#questions">Questions</a>
+  <a class="button small" href="#get">Get ALPHA</a>
+</nav>
+<header class="hero" id="top">
+  <h1 style="--n:10"><span>Go inside</span> <span>your</span> <span>portfolio.</span></h1>
+  <svg class="ribbon" viewBox="0 0 28 28" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="-3" y="-3" width="34" height="34"><path class="trace" d="M24.4 23.1C17 23.1 15.4 6.4 9 6.4C5 6.4 2.9 10.2 2.9 14.7C2.9 19.4 4.9 23.1 8.6 23.1C13.8 23.1 18.4 12.6 25.2 3.6" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" pathLength="1"/></mask></defs><image href="media/mark-hero.webp" width="28" height="28" mask="url(#m)"/></svg>
+  <div class="foot">
+    <p class="lead">ALPHA is a portfolio app for your own computer. Ask it about your stocks, watch it draw the chart, and see what a crash could cost you.</p>
+    <form class="code" data-code>
+      <label for="code1">Have a code? It's your way in.</label>
+      <div><input id="code1" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ALPHA-XXXXX-XXXXX"><button class="button">Unlock</button></div>
+      <p class="fine">Free with a code. For Windows 10 or 11, and macOS 14 or newer.</p>
+    </form>
+  </div>
+</header>
+<main id="main">
+<div class="dive" aria-hidden="true"><div class="pin"><div class="night"></div><div class="window"><video src="media/draw.mp4" poster="media/draw.jpg" muted loop playsinline data-auto></video></div></div></div>
+<section class="does" id="does" aria-labelledby="why">
+  <div class="pin">
+    <div class="top"><h2 id="why">Seven reasons to open it</h2><div class="dots" id="dots"></div></div>
+    <div class="deck" id="deck"></div>
+    <p class="fine">Real ALPHA screens from version 8, with a sample account and paper money. Examples, not recommendations.</p>
+  </div>
+</section>
+<section class="say-it"><p id="fill">Ask what you own, why it moved and what a crash could cost. ALPHA shows how it got every answer, and no order goes in without your yes.</p></section>
+<section class="film" id="film">
+  <div class="screen"><video src="media/film.mp4" poster="media/film.jpg" preload="none" playsinline></video><button class="play" aria-label="Play the film, 58 seconds, with sound"><i></i><span>Play the film<small>58 seconds, best with sound</small></span></button></div>
+  <p class="sharp"><button class="button" id="sharpfilm" type="button" hidden>Play in 4K</button></p>
+</section>
+<section class="fresh" id="new">
+  <h2>Walk away. It keeps watching.</h2>
+  <p class="lead">Leave ALPHA alone for a few minutes and it becomes a market terminal: world clocks, headlines, charts, the stocks closest to breaking out and estimated options gamma. Move the mouse and you're back where you were.</p>
+  <div class="views"><img src="media/rest-gamma.jpg" width="1280" height="738" loading="lazy" alt="The Gamma desk rest screen: estimated dealer gamma by price, the S&amp;P 500 fund's chart and stocks close to a breakout."><img src="media/rest-globe.jpg" width="636" height="695" loading="lazy" alt="The Orbit rest screen: the Earth in dots with real daylight and the world's stock exchanges."></div>
+  <p class="fine">Two of six layouts, real screens from version 8.2. Prices are delayed, and the stocks shown aren't recommendations. Gamma is an estimate.</p>
+  <div class="daily"><h3>A stock of the day, for the brave</h3><div><p>At 9:00 AM New York time ALPHA starts scanning about 3,500 US stocks by itself. At 9:27 it locks a pick and up to two backups, or none. A challenge with $1,000 of pretend money compounds every result.</p><p><b>Don't mistake it for easy money.</b> Most people who day trade lose. Almost half of the tested trades lost too, and paying 2% more for each buy turned the test's whole gain into a loss. ALPHA never buys these picks for you.</p></div></div>
+</section>
+<section class="proof" id="honest">
+  <h2>This rule beat the market in our tests</h2>
+  <p class="lead">Six-month leaders buys the 20 stocks that rose most over the past six months. Once a month it checks the list again, keeps what's still on it and sells the rest.</p>
+  <div class="grew"><p><b>$62,274</b><span>What $10,000 in the rule became, simulated from January 24, 2020 to December 24, 2026</span></p><p><b>$24,568</b><span>What the same $10,000 became in SPY, the S&amp;P 500 fund</span></p></div>
+  <div class="plot" id="plot">
+    <div class="read" id="read"></div>
+    <div class="area"><canvas id="curve" tabindex="0" role="slider" aria-label="Growth of the rule, SPY, QQQ and the average stock, simulated. Use the arrow keys to move through the days."></canvas><i id="hair" hidden></i><i id="veil"></i></div>
+    <p class="hint" id="hint">Move across the chart to see any day.</p>
+  </div>
+  <div class="pair">
+    <div><h3>Year by year</h3><p>It beat SPY in five of the seven years and fell behind in 2021 and 2022. Press a year to see it in the chart.</p><div class="years" id="years"></div><div class="key"><span><i class="k1"></i>The rule</span><span><i class="k2"></i>SPY</span></div></div>
+    <div><h3>How far it fell</h3><p>At its worst it was down 44%, from June 22 to November 20, 2026. It hasn't made that back yet. SPY's worst fall in these years was 34%.</p><div class="area low"><canvas id="falls" role="img" aria-label="Distance below the previous high. The rule's worst was 43.6 percent, SPY's was 33.7 percent."></canvas></div><div class="key"><span><i class="k1"></i>The rule, below its last high</span><span><i class="k2"></i>SPY</span></div></div>
+  </div>
+  <div class="pair">
+    <div><h3>A few big winners did the work</h3><p>Only 49% of its 398 trades made money. The average winner gained 41% and the average loser lost 14%.</p><div class="deals" id="deals"></div></div>
+    <div><h3>Side by side</h3><p>The average stock is every stock ALPHA follows, owned equally.</p><div class="wide"><table><thead><tr><th scope="col"><span class="off">Measure</span></th><th scope="col">The rule</th><th scope="col">SPY</th><th scope="col">QQQ</th><th scope="col">Average stock</th></tr></thead><tbody id="sides"></tbody></table></div></div>
+  </div>
+  <div class="doubt">
+    <h3>Why the real result could be worse</h3>
+    <div><p><b>It could be luck.</b> The daily lead over SPY isn't big enough to rule that out. Starting on other days gave totals from +451% to +565%.</p>
+    <p><b>Failed companies are missing.</b> The test only knows stocks that still trade today, which flatters it. Choosing from the 100 most traded stocks instead of 200, it made 19.5% a year, against 13.9% for SPY.</p>
+    <p><b>We tried 80 rules.</b> This one beat SPY in both the older and the newer half of the test, but it ranked 11th on the older half. When you try that many, some look good by chance.</p>
+    <p><b>Real funds did less.</b> Of three real funds built on a similar idea, one beat SPY by 2.9 points a year, one roughly matched it and one trailed by 3.9, each since it opened.</p></div>
+  </div>
+  <p class="fine">A simulation on past prices, not anyone's real returns. Each purchase and each sale cost 0.1%. Taxes aren't counted, and a rule that trades this often can owe a lot. The stocks shown are examples from the test, not recommendations. Past results don't tell you what comes next, and you can lose money.</p>
+</section>
+<section class="honest">
+  <h2>This one didn't</h2>
+  <div class="tests">
+    <figure aria-label="ALPHA's stock ranking, simulated from 2019: 13.9 percent a year. SPY: 15.2 percent a year.">
+      <h3>ALPHA's stock ranking</h3>
+      <p>Ranks companies on 58 facts, such as sales growth, earnings and price. It trailed SPY, so use it as a research list.</p>
+      <figcaption>Simulated from 2019 on companies that were in the S&amp;P 500 at the time, after trading costs and before taxes. Not anyone's real returns.</figcaption>
+    </figure>
+    <figure>
+      <div><b>13.9%</b><i style="width:91%"></i><span>ALPHA's ranking, a year</span></div>
+      <div class="spy"><b>15.2%</b><i style="width:100%"></i><span>SPY, a year</span></div>
+    </figure>
+  </div>
+</section>
+<section class="wont">
+  <h2>What it won't do</h2>
+  <dl>
+    <div><dt>It won't trade behind your back</dt><dd>Every account starts on paper money, and every order waits for your yes.</dd></div>
+    <div><dt>It won't hide a miss</dt><dd>Each call is written down when it's made. The ones that go wrong stay on the list.</dd></div>
+    <div><dt>It won't fake a number</dt><dd>When data is missing, it says so. Prices are end of day or about 15 minutes behind, and labeled that way.</dd></div>
+    <div><dt>It won't collect your portfolio</dt><dd>Your accounts are stored on your computer. ALPHA looks up prices, news and updates online. If you connect Claude, your questions go to it with the data needed to answer.</dd></div>
+  </dl>
+</section>
+<section class="get" id="get">
+  <div class="card" id="card">
+    <div class="face">
+      <svg class="ribbon" viewBox="0 0 28 28" aria-hidden="true"><image href="media/mark-big.webp" width="28" height="28"/></svg>
+      <p class="kind" id="kind">Private invitation</p>
+      <h2 id="hello">Your code opens this card.</h2>
+      <p id="note">Each code unlocks the download right here in your browser.</p>
+      <form class="code" data-code id="ask">
+        <label for="code2">Your code</label>
+        <div><input id="code2" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ALPHA-XXXXX-XXXXX"><button class="button gold">Unlock</button></div>
+      </form>
+      <p class="say" id="say" role="status"></p>
+      <div id="in" hidden><button class="button gold wide" id="down">Download ALPHA</button><button class="swap" id="swap" hidden></button><div class="bar" id="bar" hidden><i></i></div>
+        <div class="first" id="first" hidden>
+          <h3>Your Mac will stop ALPHA once. Here's how to open it.</h3>
+          <ol>
+            <li>Open the zip and drag ALPHA into <b>Applications</b>.</li>
+            <li>Double-click ALPHA. When your Mac says it was not opened, press <b>Done</b>, not Move to Trash.</li>
+            <li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and scroll to the bottom.</li>
+            <li>Next to the message about ALPHA, press <b>Open Anyway</b>. Confirm, and enter your Mac password if it asks.</li>
+          </ol>
+          <p class="look" aria-hidden="true"><span>A message about ALPHA</span><b>Open Anyway</b></p>
+          <p class="fine">This happens because ALPHA isn't registered with Apple, so Apple hasn't checked it. Only continue if you trust whoever gave you the code. No button? Open ALPHA again, press Done, and look again.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="steps">
+    <h2>Three steps, a few minutes</h2>
+    <div class="os" role="group" aria-label="Your computer"><button type="button" data-os="windows" aria-pressed="true">Windows</button><button type="button" data-os="mac" aria-pressed="false">Mac</button></div>
+    <ol>
+      <li><b>Unlock and download</b><span id="size">Type your code, then press Download.</span></li>
+      <li data-for="windows"><b>Open the installer</b><span>Windows may show a blue "Windows protected your PC" screen, because the installer isn't signed by a company yet. If you trust whoever gave you the code, choose <em>More info</em>, then <em>Run anyway</em>.</span></li>
+      <li data-for="mac" hidden><b>Open it on your Mac</b><span>Open the zip and drag ALPHA into Applications. The first time you open it, your Mac says ALPHA was not opened, because it isn't registered with Apple. Press <em>Done</em>. If you trust whoever gave you the code, go to <em>System Settings</em>, <em>Privacy &amp; Security</em>, scroll to the bottom and press <em>Open Anyway</em>.</span></li>
+      <li><b>Make your first portfolio</b><span>ALPHA asks a few questions and starts you on paper money. A short tour shows you the buttons.</span></li>
+    </ol>
+    <p class="fine">No code yet? Codes come from the person who told you about ALPHA.</p>
+  </div>
+</section>
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>What does it cost?</summary><p>Nothing, with a code. You don't enter a card or make an account with us.</p></details>
+    <details><summary>Does it trade real money?</summary><p>Not unless you set that up. Accounts start on paper. Live trading needs your own broker connection, a separate switch and your approval for each order.</p></details>
+    <details><summary>Is this financial advice?</summary><p>No. ALPHA is software, not a licensed adviser. It can be wrong, and any stock can lose money. You make every decision.</p></details>
+    <details><summary>Does it work on a Mac or a phone?</summary><p>It works on Macs with macOS 14 or newer, with either an Apple or an Intel chip. The Mac version is new, so if something doesn't work, tell the person who gave you your code. There's no phone version. Each code opens the Windows version, the Mac version or both.</p></details>
+    <details id="mac-help"><summary>My Mac says "ALPHA" was not opened</summary><p>Macs block apps that aren't registered with Apple, and ALPHA isn't yet. That means Apple hasn't checked it, so only continue if you trust whoever gave you the code. Press <b>Done</b>, open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and scroll to the bottom. Next to the message about ALPHA, press <b>Open Anyway</b>, confirm, and enter your Mac password if it asks. If the button isn't there, open ALPHA again, press Done, and look again. You do this once for each version.</p></details>
+    <details><summary>Do I need to pay for data or AI?</summary><p>No. It works with free price data and its own built-in analysis. You can connect your own Claude account for open-ended questions, and Claude charges for that separately.</p></details>
+    <details><summary>How do updates work?</summary><p>ALPHA tells you when there's a new version and what changed. Nothing installs until you press Update, and your data is backed up first. On a Mac, you download the new version here and put it in Applications in place of the old one. Your accounts stay.</p></details>
+    <details><summary>My code doesn't work</summary><p>Check for typing mistakes first; capitals and dashes don't matter. If it still doesn't open, it may have run out or been turned off. Ask the person who gave it to you for a new one.</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <div><p>Real app, sample accounts, paper money. Not financial advice. Analysis can be wrong and any stock can lose money. ALPHA isn't connected with any company whose stock appears here.</p><p id="hash" class="fine"></p><button class="replay" id="replay" type="button" ></button></div>
+  <a class="huge" href="#top" aria-label="ALPHA, back to the top"><img src="media/mark-big.webp" alt="">ALPHA</a>
+</footer>
+<script src="site.js?v=b284c6da"></script>
+</body>
+</html>
